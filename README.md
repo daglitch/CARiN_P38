@@ -82,7 +82,7 @@ The overall plan is in [phase3-plan.md](phase3-plan.md) and the project brief is
 | [tests/](tests/) | Python tests |
 | [run-viewer.bat](run-viewer.bat), `viewer/` | map viewer for the original disc (`viewer/` is generated and git-ignored) |
 | [opencarin-contributions.md](opencarin-contributions.md), [opencarin-issue6-comment.md](opencarin-issue6-comment.md) | data points from this disc for the OpenCarin issue tracker |
-| [opencarin-issue20-comment.md](opencarin-issue20-comment.md), [opencarin-house-numbers-issue.md](opencarin-house-numbers-issue.md), [opencarin-issue1-reply.md](opencarin-issue1-reply.md) | drafts for OpenCarin: the spatial index, the house numbers at DB-REL 26, and a reply about the US disc (not posted); `tools/check_layer_params.py` backs the first |
+| [opencarin-issue20-comment.md](opencarin-issue20-comment.md), [opencarin-house-numbers-issue.md](opencarin-house-numbers-issue.md), [opencarin-issue1-reply.md](opencarin-issue1-reply.md) | drafts for OpenCarin: the spatial index, the house numbers at DB-REL 26, and a reply about the US disc (not posted). Also [opencarin-issue22-comment.md](opencarin-issue22-comment.md) (TMC; `tools/check_tmc.py`), [opencarin-issue25-comment.md](opencarin-issue25-comment.md) (`0x07` sections) and [opencarin-issue6-comment2.md](opencarin-issue6-comment2.md) (superblock `+0x22` / `+0x2C` on more discs); `tools/check_layer_params.py` backs the first |
 | `third_party/` | OpenCarin clone (git-ignored) |
 | `out/` | build output, caches and logs (git-ignored) |
 
