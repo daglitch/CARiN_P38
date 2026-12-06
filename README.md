@@ -82,6 +82,7 @@ The overall plan is in [phase3-plan.md](phase3-plan.md) and the project brief is
 | [tests/](tests/) | Python tests |
 | [run-viewer.bat](run-viewer.bat), `viewer/` | map viewer for the original disc (`viewer/` is generated and git-ignored) |
 | [opencarin-contributions.md](opencarin-contributions.md), [opencarin-issue6-comment.md](opencarin-issue6-comment.md) | data points from this disc for the OpenCarin issue tracker |
+| [opencarin-issue20-comment.md](opencarin-issue20-comment.md), [opencarin-house-numbers-issue.md](opencarin-house-numbers-issue.md) | drafts for OpenCarin: the spatial index and the house numbers at DB-REL 26 (not posted); `tools/check_layer_params.py` backs the first |
 | `third_party/` | OpenCarin clone (git-ignored) |
 | `out/` | build output, caches and logs (git-ignored) |
 
