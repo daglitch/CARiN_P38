@@ -6,7 +6,7 @@ I can't share the image or the `carindb` file: the map data is Navtech's and sti
 
 **BBOXes**
 - One quadtree for the whole disc. Every layer in `0x07` has the same root square: corner (1,240,326,144, −171,088,640), side 671,088,640 = 5 · 2^27, covering North America. Only `0x1E` has a root of its own (side 3 · 2^28).
-- Every tile is a cell of that quadtree: its side is root / 2^k and its corner is a multiple of its own size from the root corner. Tiles are 1:1 or 2:1.
+- Every tile is a cell of that quadtree: its side is root / 2^k and its corner is a multiple of its own size from the root corner.
 - Street tiles (`0x00`) sit in a 512² grid of `0x09` cells, `0x06` in 256², `0x03` / `0x02` / `0x01` in 128² / 64² / 32².
 - `0x07` records are 24 bytes at this DB-REL (two parameters, not four). I'm posting the full table in #20.
 
@@ -17,7 +17,7 @@ I can't share the image or the `carindb` file: the map data is Navtech's and sti
 
 **Address search**
 - The chain is the one in OpenCarin's docs: `0x0A` → `0x0D` city trie → `0x0C` city → `0x0F` street trie → `0x0E` street → S2 run in a `0x00` tile → `0x04` house numbers.
-- Differences at DB-REL 26: trie records are 12 bytes; `0x0E` S1 is 4 bytes, not 6; `0x0E` S2 is 24 bytes; `0x06` POI records are 20 bytes.
+- Record sizes at DB-REL 26: trie records are 12 bytes; `0x0E` S1 is 4 bytes, not 6; `0x0E` S2 is 24 bytes; `0x06` POI records are 20 bytes.
 - House numbers have the DVD layout. I'm opening a separate issue with the details and a left / right check against US Census data.
 
 The repo also has a viewer that draws the decoded roads over OpenStreetMap, and a tool that builds a new disc of this format from OSM data. If a specific block or byte range would help your QGIS plugin, ask and I'll post the hex.
